@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 86" role="img" aria-labelledby="title desc">
+<title id="title">Systems, Automation &amp; Monitoring LTD</title>
+<desc id="desc">Signal loop symbol with company wordmark.</desc>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#2056FF"/>
+    <stop offset="1" stop-color="#FF5C35"/>
+  </linearGradient>
+</defs>
+<g transform="translate(4 5)">
+  <rect x="0" y="0" width="72" height="72" rx="22" fill="#111318"/>
+  <path d="M16 38c7-18 14-18 21 0s14 18 21 0" fill="none" stroke="#B8FF3D" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="16" cy="38" r="4.5" fill="#2056FF"/>
+  <circle cx="58" cy="38" r="4.5" fill="#FF5C35"/>
+</g>
+<g fill="#111318" font-family="Arial, sans-serif">
+  <text x="96" y="35" font-size="25" font-weight="800" letter-spacing=".3">SYSTEMS, AUTOMATION</text>
+  <text x="96" y="64" font-size="18" font-weight="700" letter-spacing="3.6">&amp; MONITORING LTD</text>
+</g>
+</svg>
